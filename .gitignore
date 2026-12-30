@@ -1,0 +1,12 @@
+/target/
+.DS_Store
+.env
+.env.*
+!/.env.example
+/lab/
+/.local/
+*.pem
+*.key
+*.conf
+*credentials*.json
+*client_secret*.json
